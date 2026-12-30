@@ -119,8 +119,6 @@ The Lambda conditional notification tests also confirmed that a high-pressure ev
 
 ![Serial Monitor — pressure readings](images/serial-monitor-high-normal.png)
 
-[Additional serial readings](images/serial-monitor-readings.png)
-
 ### AWS IoT Core MQTT Test Client
 
 ![AWS MQTT — normal pressure](images/aws-mqtt-normal.png)
@@ -154,7 +152,6 @@ AWS-IoT-Accident-Detection-ESP32-CAM/
 │   └── Setup_Guide.md
 └── images/
     ├── hardware-prototype.jpg
-    ├── serial-monitor-readings.png
     ├── serial-monitor-high-normal.png
     ├── aws-mqtt-normal.png
     ├── aws-mqtt-high-pressure.png
