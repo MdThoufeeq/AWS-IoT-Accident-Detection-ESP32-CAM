@@ -1,0 +1,5 @@
+{
+  "device": "ESP32CAM_ACCIDENT",
+  "pressure_adc": 18954,
+  "pressure_voltage": 2.35
+}
